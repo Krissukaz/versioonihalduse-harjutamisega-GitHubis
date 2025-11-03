@@ -12,3 +12,5 @@ Avatud lähtekoodiga kogukonnad – tuhandeid vabavaraprojekte saadaval kõigile
 
 
 Ma saan GitHubi edaspidi kasutada oma projektide hoidmiseks ja versioonide haldamiseks ning teistega koostöö tegemiseks koodi arendamisel. See aitab mul jälgida muudatusi ja õppida teiste programmeerijate näidetest.
+
+GitHub Inc asutati **2008. aastal** nelja arendaja – **Tom Preston-Werneri, Chris Wanstrathi, PJ Hyetti ja Scott Chaconi** – poolt. GitHubi teenus tehti avalikult kättesaadavaks samuti **2008. aastal**, pakkudes programmeerijatele lihtsat viisi oma Git-projektide hoiustamiseks ja koostööks. Hiljem, **2018. aastal**, ostis Microsoft GitHubi ära.
