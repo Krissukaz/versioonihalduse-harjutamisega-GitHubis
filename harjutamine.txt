@@ -9,3 +9,6 @@ Ettevõtted ja meeskonnad – et hallata suuri koodibaase ja teha koostööd (nt
 Õpilased ja õpetajad – õppimiseks, harjutamiseks ja projektide jagamiseks.
 
 Avatud lähtekoodiga kogukonnad – tuhandeid vabavaraprojekte saadaval kõigile.
+
+
+Ma saan GitHubi edaspidi kasutada oma projektide hoidmiseks ja versioonide haldamiseks ning teistega koostöö tegemiseks koodi arendamisel. See aitab mul jälgida muudatusi ja õppida teiste programmeerijate näidetest.
