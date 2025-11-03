@@ -1,0 +1,11 @@
+GitHub on veebiplatvorm, mida kasutatakse koodi hoiustamiseks, jagamiseks ja koostööks tarkvaraarenduses. 
+
+GitHubi kasutavad:
+
+Tarkvaraarendajad ja insenerid – isiklikeks projektideks või tööalaselt.
+
+Ettevõtted ja meeskonnad – et hallata suuri koodibaase ja teha koostööd (nt Microsoft, Google, Meta).
+
+Õpilased ja õpetajad – õppimiseks, harjutamiseks ja projektide jagamiseks.
+
+Avatud lähtekoodiga kogukonnad – tuhandeid vabavaraprojekte saadaval kõigile.
